@@ -1,4 +1,4 @@
-# WAQT — Premium Watch Collection
+# WAQT - Premium Watch Collection
 
 A modern, responsive e-commerce storefront built with React and Vite. WAQT provides a clean shopping interface with dynamic product loading, product search, category filtering, and an interactive shopping cart.<br>
 **Category:** Web Development & E-Commerce<br> 
