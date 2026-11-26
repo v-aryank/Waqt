@@ -1,4 +1,4 @@
-# MSTIA Challenge 08 — WAQT (Mr. Karim’s E-Commerce Hub)
+# WAQT — Premium Watch Collection
 
 A modern, responsive e-commerce storefront built with React and Vite. WAQT provides a clean shopping interface with dynamic product loading, product search, category filtering, and an interactive shopping cart.<br>
 **Category:** Web Development & E-Commerce<br> 
@@ -63,7 +63,7 @@ The frontend retrieves product information from a public mock API and provides l
 ## Project Structure
 
 ```text
-MSTI_Arena-ASL-08/
+Waqt/
 │
 ├── backend/                 # Backend implementation (in progress)
 │
@@ -105,7 +105,7 @@ git clone https://github.com/aryanaritro/MSTI_Arena-ASL-08.git
 ### 2. Enter the project directory
 
 ```bash
-cd MSTI_Arena-ASL-08
+cd Waqt
 ```
 
 ### 3. Install dependencies
@@ -193,14 +193,10 @@ Planned improvements include:
 
 ## Project Information
 
-**Project Name:** WAQT — Mr. Karim’s E-Commerce Hub  
-**Competition:** ASL National Arena  
+**Project Name:** WAQT  
+**Competition:** Multi-stage Technical Innovation Arena
 **Challenge:** #08 — E-Commerce Hub  
-**GitHub Account:** [aryanaritro](https://github.com/aryanaritro)  
-**Repository:** [MSTI_Arena-ASL-08](https://github.com/aryanaritro/MSTI_Arena-ASL-08)
+**GitHub Account:** [v-aryank](https://github.com/aryanaritro)  
+**Repository:** [Waqt](https://github.com/v-aryank/Waqt.git)
 
 ---
-
-## License
-
-This project is developed for the ASL National Arena competition.
